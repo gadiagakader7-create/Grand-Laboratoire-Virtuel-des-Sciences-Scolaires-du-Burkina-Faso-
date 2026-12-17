@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #0c1320;
+    color: #f1f5f9;
+    font-family: "Plus Jakarta Sans", "Outfit", "Segoe UI", system-ui, -apple-system, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+}
+
+.font-mono-tabular {
+  font-family: ui-monospace, "SFMono-Regular", "JetBrains Mono", "Roboto Mono", monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Tactile mobile-friendly range slider */
+input[type="range"].lab-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 44px;
+  background: transparent;
+  cursor: pointer;
+  touch-action: pan-y;
+}
+
+input[type="range"].lab-slider:focus {
+  outline: none;
+}
+
+input[type="range"].lab-slider::-webkit-slider-runnable-track {
+  height: 10px;
+  border-radius: 9999px;
+  background: #1e293b;
+  border: 1px solid #334155;
+}
+
+input[type="range"].lab-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 28px;
+  width: 28px;
+  border-radius: 9999px;
+  background: #f59e0b;
+  border: 3px solid #fef3c7;
+  margin-top: -10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].lab-slider:active::-webkit-slider-thumb {
+  transform: scale(1.12);
+}
+
+input[type="range"].lab-slider::-moz-range-track {
+  height: 10px;
+  border-radius: 9999px;
+  background: #1e293b;
+  border: 1px solid #334155;
+}
+
+input[type="range"].lab-slider::-moz-range-thumb {
+  height: 28px;
+  width: 28px;
+  border-radius: 9999px;
+  background: #f59e0b;
+  border: 3px solid #fef3c7;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+}

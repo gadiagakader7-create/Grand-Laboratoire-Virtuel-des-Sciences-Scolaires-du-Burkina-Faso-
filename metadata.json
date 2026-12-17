@@ -1,0 +1,6 @@
+{
+  "name": "Labo Physique-Chimie BF",
+  "description": "Laboratoire scolaire virtuel 3D hors-ligne de Physique-Chimie (Première et Terminale C/D, Burkina Faso) : circuit électrique, continuité et loi d'Ohm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
